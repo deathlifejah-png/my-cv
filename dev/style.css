@@ -6,9 +6,6 @@
   font-display: swap;
 }
 
-html {
-  scrollbar-gutter: stable;
-}
 
 @media (prefers-reduced-motion: no-preference) {
   html {
@@ -1487,7 +1484,7 @@ body {
 .forHRD2026{display:none}
 .mobilexxsD2026{display:flex;}
 .mobilexxsD2026 a:link,
-.mobilexxsD2026 a:visited{display:inline-block;width:40px;height:40px;background:#373737;border-radius:8px;-webkit-border-radius:8px;-moz-border-radius:8px;position:relative;}
+.mobilexxsD2026 a:visited{display:inline-block;width:40px;height:40px;background:#373737;border-radius:12px;-webkit-border-radius:12px;-moz-border-radius:12px;position:relative;}
 .mobilexxsD2026 a:hover{background:#6d6c6c;}
 .mobilexxsD2026 a::before{content:'';position:absolute;width:24px;height:24px;top:8px;left:7px;background:url(../content/icons.svg) 0 0 no-repeat;background-size:184px 38px;background-position:0px 0px;}
 }
@@ -1539,7 +1536,7 @@ body {
 .navD2026{gap:12px}
 .mobilexxsD2026{display:flex;}
 .mobilexxsD2026 a:link,
-.mobilexxsD2026 a:visited{display:inline-block;width:30px;height:30px;background:#373737;border-radius:8px;-webkit-border-radius:8px;-moz-border-radius:8px;position:relative;}
+.mobilexxsD2026 a:visited{display:inline-block;width:30px;height:30px;background:#373737;border-radius:12px;-webkit-border-radius:12px;-moz-border-radius:12px;position:relative;}
 .mobilexxsD2026 a:hover{background:#6d6c6c;}
 .mobilexxsD2026 a::before{content:'';position:absolute;width:24px;height:24px;top:2px;left:2px;background:url(../content/icons.svg) 0 0 no-repeat;background-size:184px 38px;background-position:0px 0px;transform: scale(0.8);}
 .mobtgD2026{display:none}
@@ -1603,7 +1600,7 @@ body {
 .headlogoD2026{transform: scale(0.8);}
 .headerD2026{gap:8px;justify-content:space-between;}
 .headerD2026>div:first-child{display:flex;gap:8px;}
-.navD2026{display:flex;align-items:center;gap:16px;}}
+.navD2026{display:flex;align-items:center;gap:8px;}}
 @media only screen and (min-width : 200px) and (max-width : 360px){
 .headerD2026 .navD2026 span{display:none}
 .footlogoD2026{display:block;width:20px;min-width:20px;height:20px;}
